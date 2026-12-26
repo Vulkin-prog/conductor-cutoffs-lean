@@ -9,7 +9,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | 2.2 proved, 2.1 open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
-| 5 | Upper bounds with prescribed prime factors | `lem:Euler` | (int-primes) proved, 5.1 open |
+| 5 | Upper bounds with prescribed prime factors | `lem:Euler` | 5.1 proved |
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | 8.1 open, 8.2 reduced to 2.1 |
@@ -75,4 +75,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [EulerPowers](../ConductorCutoffs/EulerPowers.lean) and [EulerSecond](../ConductorCutoffs/EulerSecond.lean) prove the prime-power reduction and the uniform second-cost estimate of Lemma 5.1. [PrimeHarmonic](../ConductorCutoffs/PrimeHarmonic.lean) and [EulerFactors](../ConductorCutoffs/EulerFactors.lean) supply the two small errors.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The second Euler cost has a uniform subexponential bound. The transition and variational theorems are open.
+- [Empirical](../ConductorCutoffs/Empirical.lean) proves the mass and first-moment formulas and the two budgets. [EulerPerturbation](../ConductorCutoffs/EulerPerturbation.lean) proves multiplicativity of the exponential. [EulerPrice](../ConductorCutoffs/EulerPrice.lean) and [EulerConditions](../ConductorCutoffs/EulerConditions.lean) check the local hypotheses.
+- [EulerJ](../ConductorCutoffs/EulerJ.lean) proves (firstEuler). [EulerLinear](../ConductorCutoffs/EulerLinear.lean) and [EulerFirst](../ConductorCutoffs/EulerFirst.lean) control the linear terms including the tails. [EulerLemma](../ConductorCutoffs/EulerLemma.lean) gives Lemma 5.1 as `Euler.euler` and the matrix cost as `Euler.matrix_cost`.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The transition and variational theorems are open.
