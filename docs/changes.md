@@ -113,4 +113,10 @@ The variational identity of Lemma 2.2 holds for arbitrary finite positive Borel 
 
 The proof scales the positive test by dividing it by `u`. Both reference densities are then integrable on the whole half-line in the finite-moment case. A regularized ratio of square roots in `[ε,1/ε]` has pointwise excess at most `ε(a+b)` for densities `a,b`. On the singular part one takes `ε`. A single continuous approximation for the combined finite control measure suffices, with clipping after approximation and a prescribed limiting constant. This avoids the endpoint interpolation in the article. Outside the budget, a common compact truncation of `u` detects the excess even for divergent moments.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §§1, 2 and 8 · The optimization step
+
+The same proof of the deficit identity works for all real `t` when `z>0` and `z+t>0`. This covers the parameter range needed later for the mass constraint. The singular and absolutely continuous parts are treated separately, using the exact first moment of the proposed maximizer. The resulting gap is uniform over any closed set missing it. The cost integral and its scaling in the total intensity are evaluated separately.
+
+These are results on the continuous variational problem. The passage from sums over integers to that problem still requires Theorem 2.1.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
