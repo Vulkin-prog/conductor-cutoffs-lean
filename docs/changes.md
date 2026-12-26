@@ -319,4 +319,10 @@ Take the singleton resonator at 1. The transfer and the bounds on the mean and m
 
 For every fixed positive ξ up to and including 2, the loss can still exceed any fixed power of the logarithm at the stated ceiling and square-root scale. In fact for each d below ξ the loss is at least `exp(d S)` for all sufficiently large V. This holds for every permitted first support and either Möbius sign, with the original normalization by Q. The estimate before specializing to the ceiling works uniformly between V and the ceiling and throughout the corresponding extended range of Q. The hypothesis on the gap between the lengths in the upper bound stays essential.
 
-All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. Work on the probability consequences in §2 and the independent statement audit is in progress. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §2 · Exponential concentration
+
+For every closed set missing the optimizer, the fraction of weight there is at most `exp(-c S)` for some positive c. This applies to every sequence of data attaining the sharp projection rate. The conclusion uses the original sampling weights, including at the varying orders p. The implication needs only Q between 1 and the full length.
+
+For the matrix, the proof includes positive semidefiniteness as a complex matrix and existence of a normalized top eigenvector on every nonempty positive index set. Every such eigenvector satisfies the stated concentration bound. The finite estimate compares the squared mass of the restriction to the ratio of the two spectral norms.
+
+All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. The exponential concentration conclusions of §2 are checked. The explicit two prime-factor limits and the independent statement audit are in progress. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

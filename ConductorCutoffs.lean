@@ -31,3 +31,6 @@ public import ConductorCutoffs.SignTransfer
 public import ConductorCutoffs.TransitionLower
 public import ConductorCutoffs.TransitionFixed
 public import ConductorCutoffs.TransitionFailure
+public import ConductorCutoffs.ModulusProbability
+public import ConductorCutoffs.EigenvectorExistence
+public import ConductorCutoffs.EigenvectorConcentration

@@ -8,7 +8,7 @@ PDF SHA-256 · `dacf76bbde1c34fd05ecc0fcae5f9cdd42350dabe36e2363fa5938926a4b24e5
 
 The targets include the transition between the two cutoffs, the variational principle and the bounds on GCD matrices.
 
-All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. Work on the probability consequences in §2 and the independent statement audit is in progress. No Palomar submission has been made for this work.
+All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. The exponential concentration conclusions of §2 are checked. The explicit two prime-factor limits and the independent statement audit are in progress. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 

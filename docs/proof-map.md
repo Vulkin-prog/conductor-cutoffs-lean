@@ -128,4 +128,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Longer lengths](../ConductorCutoffs/TransitionFailure.lean) · `Transition.larger` (1.3) uses exactly the integer V, ceiling, square-root scale and original error moment. See also [the exponential excess](../ConductorCutoffs/TransitionLonger.lean), valid over the full interval of permitted lengths.
 
-All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. Work on the probability consequences in §2 and the independent statement audit is in progress.
+- [Concentration of moduli](../ConductorCutoffs/ModulusProbability.lean) · `Concentration.moduli`. [Complex matrix](../ConductorCutoffs/EigenvectorExistence.lean) · `Concentration.positive`, `Concentration.exists_top`. [Concentration of indices](../ConductorCutoffs/EigenvectorConcentration.lean) · `Concentration.indices` and the [finite restriction inequality](../ConductorCutoffs/EigenvectorBounds.lean).
+
+All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. The exponential concentration conclusions of §2 are checked. The explicit two prime-factor limits and the independent statement audit are in progress.
