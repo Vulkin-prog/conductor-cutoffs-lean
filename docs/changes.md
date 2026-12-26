@@ -16,4 +16,12 @@ Both bases exceed $(Y/2)^2$ for large $Y$. Factoring the difference of powers gi
 
 Each of the boundedly many integer values places the solutions on one affine line $m=an+b$ with $a>0$. On that line $P(an+b)-wP(n)$ has degree at most $r$. An identity would preserve the set of complex roots under $x\mapsto ax+b$. Iterating simultaneously on two distinct roots forces $a=1$, and the leading coefficients then give $w=1$. Thus each line contains at most $r$ solutions. This proof works on the full dyad without derivative estimates or subdivision into smaller boxes. Both the hypothesis on the roots and the exclusion of ratio one are retained.
 
-Theorem 9.1 and Lemma 9.3 are proved. Theorem 9.2 and the conductor estimates remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §9 · Theorem 9.2 and an explicit logarithmic exponent
+
+- A single scale threshold gives positivity and pairwise distinctness of the polynomial values. For distinct integer arguments, the gap between the shifted leading powers dominates the sum of the two error bounds. Ratios in any subset divided by a common divisor lift to ratios on the original dyad. This includes the empty subset and a divisor of one.
+- The weighted matrix bound follows from a separate general estimate, `RatioBound.divisor_norm`, for **any** distinct positive integers at most $N$ satisfying the ratio multiplicity hypothesis. The diagonal is removed. Bound the sum of squared off-diagonal entries by
+  $$D\left(\sum_{1\le n\le N}\frac{\tau(n)^{2A}}{n}\right)^2.$$
+  This drops the comparability restriction on the two parts of the reduced ratio. For nonnegative integer $k$ one has $\tau(n)^{k+1}\le\sum_{ab=n}\tau(a)^k\tau(b)^k$ by submultiplicativity. Taking harmonic sums and iterating gives the exponent $2^k$ on $1+\log N$. Hence $C_A=2^{\lceil2A\rceil}$ suffices for the operator norm in (Ggeneral). No optimality is asserted. For $A=0$ the uniform bound comes separately from Theorem 9.1.
+- The threshold in `polynomial_norm` is independent of the weight as well as of the subset and divisor. The conclusion uses the original positive-weight range. The intermediate harmonic and weighted matrix estimates also cover negative real weights.
+
+Theorems 9.1 and 9.2 and Lemma 9.3 are proved. The conductor estimates, including Proposition 9.4, remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

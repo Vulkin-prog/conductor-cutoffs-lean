@@ -13,7 +13,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | Open |
-| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1 and 9.3 proved, 9.2 and 9.4 open |
+| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1–9.3 proved, 9.4 open |
 | 10 | Examples for arbitrary lengths | Supporting argument | Open |
 
 ## Verified components
@@ -27,4 +27,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [ShiftedPower](../ConductorCutoffs/ShiftedPower.lean) and [Determinant](../ConductorCutoffs/Determinant.lean) bound the shifted determinant, and [AffineRoots](../ConductorCutoffs/AffineRoots.lean) excludes a polynomial identity on a line.
 - [Lattice](../ConductorCutoffs/Lattice.lean) counts solutions on the lines. [PolynomialScale](../ConductorCutoffs/PolynomialScale.lean) proves Lemma 9.3 as `ratio_pairs` for integer polynomials and all positive real ratios other than one.
 
-Theorem 9.1 and Lemma 9.3 are proved. Theorem 9.2 and the conductor estimates remain open.
+- [HarmonicMoments](../ConductorCutoffs/HarmonicMoments.lean) estimates weighted harmonic sums. [DivisorMatrix](../ConductorCutoffs/DivisorMatrix.lean) proves `RatioBound.divisor_norm` by summing over the full square of numerator-denominator pairs.
+- [PolynomialValues](../ConductorCutoffs/PolynomialValues.lean) and [DividedValues](../ConductorCutoffs/DividedValues.lean) establish positivity, injectivity, comparison of sizes and the ratio bound on each divided subset. [PolynomialNorm](../ConductorCutoffs/PolynomialNorm.lean) proves both estimates (Ggeneral) in `polynomial_norm`. The examples after the theorem are separate.
+
+Theorems 9.1 and 9.2 and Lemma 9.3 are proved. The conductor estimates, including Proposition 9.4, remain open.
