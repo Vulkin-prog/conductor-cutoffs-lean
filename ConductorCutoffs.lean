@@ -1,3 +1,3 @@
 module
 
-public import ConductorCutoffs.Incidence
+public import ConductorCutoffs.Ratios

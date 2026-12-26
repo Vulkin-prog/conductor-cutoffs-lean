@@ -8,7 +8,7 @@ PDF SHA-256 · `dacf76bbde1c34fd05ecc0fcae5f9cdd42350dabe36e2363fa5938926a4b24e5
 
 The targets include the transition between the two cutoffs, the variational principle and the bounds on GCD matrices.
 
-The rectangular incidence bound is proved. Its arithmetic applications and the remaining estimates are open. No Palomar submission has been made for this work.
+Theorem 9.1 is proved. The polynomial specialization and the conductor estimates remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -22,3 +22,5 @@ lake build
 ```
 
 The paper is by Brice Pouly. The Lean proofs were prepared with substantial assistance from OpenAI Codex (GPT-6).
+
+The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies a bound for the divisor count in positive powers of the argument. Its proof is independent of the zero results in that repository.
