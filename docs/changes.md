@@ -196,4 +196,16 @@ density-approximation theorem. The truncation and the scale can depend on the
 strict entropy threshold. This variant does not specify the original
 pointwise formula for a fixed step density.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The selection estimates of §6 are proved for resonator inputs with prescribed size, gain and additive constraints. The cell estimates include arbitrary singular mass. The selection conclusion needed for the open-set lower bounds holds at every strict entropy threshold, using logarithmic cell weights. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## Lemma 6.1 · Pointwise weights on a fixed partition
+
+The original choice $R_p=(S/\sqrt p)\sqrt{u_p g_j(u_p)/b_j}$ also works.
+Use the continuous extensions on the intervals open on the left and closed
+on the right. A common partition accommodates independent jumps between
+intervals. This includes step functions and allows piecewise continuous
+nonnegative densities. The partition, support bound, window, parity
+condition and constants in the two error estimates are fixed before
+taking the lower exponent to the entropy. The peak bound has no extra
+$o(y)$ term. The version for arbitrary profiles above uses a different
+order of quantifiers.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1, 6.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The pointwise weights of §6 work for piecewise continuous densities. The cell estimates include arbitrary singular mass. The selection conclusion needed for the open-set lower bounds holds at every strict entropy threshold, using logarithmic cell weights. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
