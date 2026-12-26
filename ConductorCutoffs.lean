@@ -28,3 +28,4 @@ public import ConductorCutoffs.SignCoefficient
 public import ConductorCutoffs.SignAverage
 public import ConductorCutoffs.PrimitiveCancellation
 public import ConductorCutoffs.SignTransfer
+public import ConductorCutoffs.TransitionLower
