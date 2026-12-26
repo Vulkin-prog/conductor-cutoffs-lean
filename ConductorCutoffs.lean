@@ -12,3 +12,4 @@ public import ConductorCutoffs.PrimeIntegral
 public import ConductorCutoffs.PrimeHarmonic
 public import ConductorCutoffs.EulerSecond
 public import ConductorCutoffs.EulerLemma
+public import ConductorCutoffs.GramUpper
