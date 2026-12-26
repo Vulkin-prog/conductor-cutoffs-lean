@@ -24,4 +24,14 @@ Each of the boundedly many integer values places the solutions on one affine lin
   This drops the comparability restriction on the two parts of the reduced ratio. For nonnegative integer $k$ one has $\tau(n)^{k+1}\le\sum_{ab=n}\tau(a)^k\tau(b)^k$ by submultiplicativity. Taking harmonic sums and iterating gives the exponent $2^k$ on $1+\log N$. Hence $C_A=2^{\lceil2A\rceil}$ suffices for the operator norm in (Ggeneral). No optimality is asserted. For $A=0$ the uniform bound comes separately from Theorem 9.1.
 - The threshold in `polynomial_norm` is independent of the weight as well as of the subset and divisor. The conclusion uses the original positive-weight range. The intermediate harmonic and weighted matrix estimates also cover negative real weights.
 
-Theorems 9.1 and 9.2 and Lemma 9.3 are proved. The conductor estimates, including Proposition 9.4, remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §3 · A cumulative proof of the law on the units
+
+In Lemma 3.1, start at conductor $f$ and independently include each prime dividing $q$ but not $f$ with probability $1/p$. For every $e\mid q$, the resulting denominator divides $e$ with probability
+$$\mathbf 1_{f\mid e}\prod_{p\mid q,\,p\nmid e}(1-1/p)
+=\mathbf 1_{f\mid e}\frac{\varphi(q)e}{q\varphi(e)}.$$
+
+This identity lets us compare the two expansions after summing over **all** denominators dividing $e$. On the additive side the frequencies are the multiples of $q/e$. On the multiplicative side the characters are precisely the lifts from modulus $e$. The two orthogonality relations give $e/q$ times the same congruence indicator on units. Induction on the divisors recovers the individual blocks. Summation over $d>D$ and subtraction from the conductor cutoff proves the claimed formula for arbitrary real $F,D$, including $q=1$.
+
+This proof bypasses the induced Gauss sum calculation for this lemma. Separate estimates of the blocks are still needed later in the paper. The unit hypothesis on $mn$ is retained.
+
+Lemmas 3.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The remaining conductor estimates, including Proposition 9.4, are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -7,7 +7,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | --- | --- | --- | --- |
 | 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | Open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
-| 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | Open |
+| 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 proved, 3.2 open |
 | 4 | A cover by common grids | `lem:grids` | Open |
 | 5 | Upper bounds with prescribed prime factors | `lem:Euler` | Open |
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
@@ -30,4 +30,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [HarmonicMoments](../ConductorCutoffs/HarmonicMoments.lean) estimates weighted harmonic sums. [DivisorMatrix](../ConductorCutoffs/DivisorMatrix.lean) proves `RatioBound.divisor_norm` by summing over the full square of numerator-denominator pairs.
 - [PolynomialValues](../ConductorCutoffs/PolynomialValues.lean) and [DividedValues](../ConductorCutoffs/DividedValues.lean) establish positivity, injectivity, comparison of sizes and the ratio bound on each divided subset. [PolynomialNorm](../ConductorCutoffs/PolynomialNorm.lean) proves both estimates (Ggeneral) in `polynomial_norm`. The examples after the theorem are separate.
 
-Theorems 9.1 and 9.2 and Lemma 9.3 are proved. The conductor estimates, including Proposition 9.4, remain open.
+- [BernoulliPrimes](../ConductorCutoffs/BernoulliPrimes.lean) and [DivisorProfile](../ConductorCutoffs/DivisorProfile.lean) give the probability on subsets of primes and its cumulative masses.
+- [AdditiveBlocks](../ConductorCutoffs/AdditiveBlocks.lean) and [ConductorBlocks](../ConductorCutoffs/ConductorBlocks.lean) prove the two cumulative identities. [Law](../ConductorCutoffs/Law.lean) separates the exact denominators in `law_exact` and proves Lemma 3.1 in `kernel_law`.
+
+Lemmas 3.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The remaining conductor estimates, including Proposition 9.4, are open.
