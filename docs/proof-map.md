@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | Open |
+| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 upper bounds proved, remainder open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
@@ -43,4 +43,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Projection](../ConductorCutoffs/Projection.lean), [DyadicBlocks](../ConductorCutoffs/DyadicBlocks.lean) and [BlockForm](../ConductorCutoffs/BlockForm.lean) establish the equality of kernels and the exact reconstruction by dyads, including the vanishing criterion (dyads).
 - [BlockCauchy](../ConductorCutoffs/BlockCauchy.lean), [ProjectionEnergy](../ConductorCutoffs/ProjectionEnergy.lean) and [BlockEstimate](../ConductorCutoffs/BlockEstimate.lean) give (block) as `Proj.estimate`. [TauWeights](../ConductorCutoffs/TauWeights.lean), [BlockPrice](../ConductorCutoffs/BlockPrice.lean) and [BlockChoices](../ConductorCutoffs/BlockChoices.lean) establish the three choices of weights for §4.
 
-Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The weighted block bound in §3 is checked. The comparison, transition and variational theorems are open.
+- [LengthRegime](../ConductorCutoffs/LengthRegime.lean) and [ComparisonRates](../ConductorCutoffs/ComparisonRates.lean) control the two length regimes. [BlockMean](../ConductorCutoffs/BlockMean.lean), [SecondMean](../ConductorCutoffs/SecondMean.lean) and [LayerMean](../ConductorCutoffs/LayerMean.lean) sum over moduli and dyadic blocks.
+- [RegionLayers](../ConductorCutoffs/RegionLayers.lean) and [RegionMean](../ConductorCutoffs/RegionMean.lean) reconstruct monotone regions. [MomentTransfer](../ConductorCutoffs/MomentTransfer.lean) interpolates. [ComparisonUpper](../ConductorCutoffs/ComparisonUpper.lean) proves (first) and (second) in `comparison_first` and `comparison_second`.
+
+Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The lower bound of Theorem 1.1 and the transition and variational theorems are open.

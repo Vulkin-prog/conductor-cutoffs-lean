@@ -66,4 +66,13 @@ The definitions of the two kernels are identified with the corresponding express
 
 The Lean blocks are $q$ times the blocks of the paper. They use the sign $\mathbf1_{d\le D}-\mathbf1_{f\le F}$, equal to the printed difference. The character support constraint $f\mid d$ is retained before summing over denominators. For $d\sim Y$, the cost in (block), after moving the normalization to the left, is explicitly bounded by $2Z^2R/Y$, with the common logarithmic allowance $Z$ of `FreeNumerator.Logs`. This $Z$ is independent of the multiplicative tilt of Lemma 3.2.
 
-Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The weighted block bound in §3 is checked. The comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## Theorem 1.1 · The two upper bounds
+
+The length split can be made uniform for $X\ge1$. Choose an integer $k\ge2$ with $k\eta\ge 2(3/2+\eta)$. Put $s=X^{1/k}$. Then $M\ge N^{1/2+\eta}$ implies $M\ge\sqrt N s^2$.
+For $R\le\sqrt N s$, the common grid bound with $\varepsilon=1/k$ costs $q^\varepsilon\le2s$ and hence $Rq^\varepsilon\le2M$. For $R>\sqrt N s$ we have $N\le R^{2-1/k}$, considering $R\le X$ and $R>X$ separately. This establishes the second estimate without a lower threshold on $X$. The loss in powers of the logarithm is explicit but has not been optimized.
+
+For the first bound, the same weighted square estimate applies for every $p\in[1,2)$. Hölder's inequality costs the divisor moment of order $p/(2-p)$. The last cells of the monotone-region decomposition contain at most one integer. Intersecting the partner interval with its height condition gives exact rectangles at the last depth as well.
+
+The formal bounds use the allowance $2^{21}\log(2X)$ from the previous formalization. Both exponents are uniform in the lengths, cutoffs, coefficients and regions. The lower bound (three) is a separate assertion.
+
+Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The lower bound of Theorem 1.1 and the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
