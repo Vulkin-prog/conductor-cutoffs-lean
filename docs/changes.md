@@ -95,4 +95,16 @@ The formal bounds use the allowance $2^{21}\log(2X)$ from the previous formaliza
 - In both Gram matrices, the pair of complementary factors lies on one rational ray. Dividing by the common gcd gives its reduced numerator and denominator. Summing over the possible gcds and bounding the two coordinates separately yields the desired squared estimate by multiplication. No separate gcd and lcm matrix arguments are needed.
 - The proof gives an explicit logarithmic power for either ratio hypothesis. It includes a corollary for $|\beta_n|\le 1$, in particular signs. The numerical exponent is a convenient upper bound.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §9 · Extension of the example after Proposition 9.4
+
+For any integer $k\ge2$ and $P(n)=n^k+1$, every positive ratio different from one occurs **at most once** on a single dyad of arguments. This also holds on a single dyad of values. The latter is the condition used for moduli or conductors in Proposition 9.4.
+
+The degree two argument in the article recovers $xy+1$ from the integer part of the square root of $P(x)P(y)$. In higher degree one recovers $xy$ instead. Indeed for $x<2y$ and $y<2x$ one has $x\le y^2$ and $y\le x^2$, hence
+
+$$
+(xy)^k \le (x^k+1)(y^k+1)< (xy+1)^k \qquad(k\ge3).
+$$
+
+Equal products now give the same product and sum of the two powers. This proves uniqueness of the unordered pair. In particular the restricted estimate with bounded second coefficients is uniform in $k$, including its implied constant. On a dyad of values the same uniformity holds for the unweighted GCD matrix. These are additions to the formalization and are separate from the published statements.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

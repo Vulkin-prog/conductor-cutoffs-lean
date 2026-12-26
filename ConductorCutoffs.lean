@@ -6,4 +6,4 @@ public import ConductorCutoffs.InductionSieve
 public import ConductorCutoffs.GridCover
 public import ConductorCutoffs.ComparisonUpper
 public import ConductorCutoffs.ComparisonLower
-public import ConductorCutoffs.PolynomialBlocks
+public import ConductorCutoffs.PowerBlocks
