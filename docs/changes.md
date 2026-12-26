@@ -82,4 +82,10 @@ The formal bounds use the allowance $2^{21}\log(2X)$ from the previous formaliza
 - Restrict $r,s$ separately by an absolute upper bound on $H$. This supplies many suitable $r$ in both short intervals of the first example, and at least $Q/96$ representations in the other two. It removes the prime number theorem in the first example and the squarefree restriction in the others.
 - Choose one $n_0$ by averaging the representation count over $n\sim N$. The total multiplicity remaining after imposing coprimality is at least $\delta Q/192$. This selection avoids an extra primality condition while preserving a common second coefficient vector. The constants are explicit and deliberately coarse.
 
-Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The counting argument for the lower bound of Theorem 1.1 is proved. The three examples and the transition and variational theorems remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §§1, 10 · All three lower bounds
+
+- The three constructions use the original normalization, full rectangles and one common second sequence. The first is a lifted primitive character test. The next two use the common index obtained by averaging. Their squared moments are each at least $\delta^6/768$ times the corresponding term in the target.
+- For $D>F$ the last construction uses the power of two in $(M,2M]$. With $q'$ the odd part of $q$, take the explicit class $(m_0+q')n_0$. An identity for cumulative divisor sums verifies the exact pairing of denominators $r$ and $2r$. In particular the convention on nonunit $m$ is used in this proof.
+- Taking the largest of the three witnesses proves the lower bound with absolute constant $\delta^6/2304$. A separate argument bounds the supremum using (first) at $p=1$. The formal statement of (three) includes positivity of the common threshold and constant. The large numerical threshold reflects the elementary choice of good conductors. No optimality is claimed for its value.
+
+Theorems 1.1, 9.1 and 9.2 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems and Proposition 9.4 remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

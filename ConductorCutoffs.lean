@@ -5,4 +5,4 @@ public import ConductorCutoffs.Law
 public import ConductorCutoffs.InductionSieve
 public import ConductorCutoffs.GridCover
 public import ConductorCutoffs.ComparisonUpper
-public import ConductorCutoffs.SharedIndex
+public import ConductorCutoffs.ComparisonLower

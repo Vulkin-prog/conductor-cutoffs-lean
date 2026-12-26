@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 upper bounds proved, remainder open |
+| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 proved, 1.2 and 1.3 open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
@@ -14,7 +14,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | Open |
 | 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1–9.3 proved, 9.4 open |
-| 10 | Examples for arbitrary lengths | Supporting argument | Counting and common index proved, examples open |
+| 10 | Examples for arbitrary lengths | Supporting argument | Proved, including the three examples |
 
 ## Verified components
 
@@ -50,4 +50,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [UnitSupply](../ConductorCutoffs/UnitSupply.lean) gives `unit_error`. [UniformConstants](../ConductorCutoffs/UniformConstants.lean) fixes the common constants and thresholds. [LawMass](../ConductorCutoffs/LawMass.lean) bounds the multiplier on the two relevant events.
 - [Representations](../ConductorCutoffs/Representations.lean) proves `small_choice`, `rep_gain` and `reps_count`. [SharedIndex](../ConductorCutoffs/SharedIndex.lean) selects one common index in `shared_index`.
 
-Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The counting argument for the lower bound of Theorem 1.1 is proved. The three examples and the transition and variational theorems remain open.
+- [ClassFourier](../ConductorCutoffs/ClassFourier.lean) extracts a character coefficient and computes the energy over reduced classes. [ExamplesForm](../ConductorCutoffs/ExamplesForm.lean) assembles local choices. [SmallCharacter](../ConductorCutoffs/SmallCharacter.lean) and [SmallExample](../ConductorCutoffs/SmallExample.lean) prove the first lower bound.
+- [ConductorGain](../ConductorCutoffs/ConductorGain.lean), [MaximalRow](../ConductorCutoffs/MaximalRow.lean) and [ManyConductors](../ConductorCutoffs/ManyConductors.lean) give the second example. [PairedDenominators](../ConductorCutoffs/PairedDenominators.lean), [NonunitSpike](../ConductorCutoffs/NonunitSpike.lean), [Spikes](../ConductorCutoffs/Spikes.lean) and [SpikedRow](../ConductorCutoffs/SpikedRow.lean) give the third.
+- [ComparisonLower](../ConductorCutoffs/ComparisonLower.lean) proves (three) as `comparison_witness` for full rectangles and `comparison_lower` over the full class, completing Theorem 1.1.
+
+Theorems 1.1, 9.1 and 9.2 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems and Proposition 9.4 remain open.
