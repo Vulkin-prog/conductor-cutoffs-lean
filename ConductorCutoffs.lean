@@ -18,3 +18,4 @@ public import ConductorCutoffs.TransitionConsequences
 public import ConductorCutoffs.ResonatorSelection
 public import ConductorCutoffs.ProfileMeshTests
 public import ConductorCutoffs.EmpiricalProbes
+public import ConductorCutoffs.ProfileSelection

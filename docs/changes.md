@@ -183,4 +183,17 @@ intervals are left closed and prime intervals are right closed. The
 oscillation estimate covers both endpoints. These estimates replace the
 approximation in L¹ by a one-sided estimate adapted to the lower bound.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The selection estimates of §6 are proved for resonator inputs with prescribed size, gain and additive constraints. The cell estimates include arbitrary singular mass. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §6 · Direct selection at any finite profile
+
+Give cell $I$ in class $j$ the level
+$\sqrt{\alpha\nu_j(I)/(b_j\int_I du/u)}$ with $0<\alpha<1$, then multiply
+it by $S/\sqrt p$. These levels simultaneously realize the cell masses
+up to scaling and give at least the truncated entropy times $\sqrt\alpha$.
+Use signed additive tests for the cardinality, the right endpoints and
+a finite family of weak coordinates. The same choice works on all sufficiently
+large scales. It remains valid for singular targets and avoids a separate
+density-approximation theorem. The truncation and the scale can depend on the
+strict entropy threshold. This variant does not specify the original
+pointwise formula for a fixed step density.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The selection estimates of §6 are proved for resonator inputs with prescribed size, gain and additive constraints. The cell estimates include arbitrary singular mass. The selection conclusion needed for the open-set lower bounds holds at every strict entropy threshold, using logarithmic cell weights. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
