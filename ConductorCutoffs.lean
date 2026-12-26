@@ -15,4 +15,4 @@ public import ConductorCutoffs.EulerLemma
 public import ConductorCutoffs.GramUpper
 public import ConductorCutoffs.TiltedBoundary
 public import ConductorCutoffs.TransitionConsequences
-public import ConductorCutoffs.ResonatorPeak
+public import ConductorCutoffs.ResonatorSelection
