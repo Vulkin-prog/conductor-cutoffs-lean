@@ -75,4 +75,11 @@ For the first bound, the same weighted square estimate applies for every $p\in[1
 
 The formal bounds use the allowance $2^{21}\log(2X)$ from the previous formalization. Both exponents are uniform in the lengths, cutoffs, coefficients and regions. The lower bound (three) is a separate assertion.
 
-Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The lower bound of Theorem 1.1 and the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §10 · An elementary supply of conductors and one common index
+
+- Use $H(q)=\sum_{d\mid q}d^{-1/2}$. Its first moment up to $Y$ is bounded by $Y\zeta(3/2)$ and $H$ is submultiplicative. For positive $q$ we get $\varphi(q)H(q)^4\ge q$. For odd positive $r$ the analogous inequality holds for the number of primitive characters. The latter follows prime power by prime power including repeated factors.
+- In the unit count, bound the floor error at divisor $d$ by the geometric mean of $1$ and $J/d$. This gives the uniform bound $\sqrt J H(q)$ for the error in replacing the count by $J\varphi(q)/q$. No comparison to an auxiliary prime product is needed.
+- Restrict $r,s$ separately by an absolute upper bound on $H$. This supplies many suitable $r$ in both short intervals of the first example, and at least $Q/96$ representations in the other two. It removes the prime number theorem in the first example and the squarefree restriction in the others.
+- Choose one $n_0$ by averaging the representation count over $n\sim N$. The total multiplicity remaining after imposing coprimality is at least $\delta Q/192$. This selection avoids an extra primality condition while preserving a common second coefficient vector. The constants are explicit and deliberately coarse.
+
+Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The counting argument for the lower bound of Theorem 1.1 is proved. The three examples and the transition and variational theorems remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

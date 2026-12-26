@@ -14,7 +14,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | Open |
 | 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1–9.3 proved, 9.4 open |
-| 10 | Examples for arbitrary lengths | Supporting argument | Open |
+| 10 | Examples for arbitrary lengths | Supporting argument | Counting and common index proved, examples open |
 
 ## Verified components
 
@@ -46,4 +46,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [LengthRegime](../ConductorCutoffs/LengthRegime.lean) and [ComparisonRates](../ConductorCutoffs/ComparisonRates.lean) control the two length regimes. [BlockMean](../ConductorCutoffs/BlockMean.lean), [SecondMean](../ConductorCutoffs/SecondMean.lean) and [LayerMean](../ConductorCutoffs/LayerMean.lean) sum over moduli and dyadic blocks.
 - [RegionLayers](../ConductorCutoffs/RegionLayers.lean) and [RegionMean](../ConductorCutoffs/RegionMean.lean) reconstruct monotone regions. [MomentTransfer](../ConductorCutoffs/MomentTransfer.lean) interpolates. [ComparisonUpper](../ConductorCutoffs/ComparisonUpper.lean) proves (first) and (second) in `comparison_first` and `comparison_second`.
 
-Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The lower bound of Theorem 1.1 and the transition and variational theorems are open.
+- [DivisorMass](../ConductorCutoffs/DivisorMass.lean) and [MassAverage](../ConductorCutoffs/MassAverage.lean) control unit density, primitive character counts and the first moment of the divisor sum. [OddSupply](../ConductorCutoffs/OddSupply.lean) counts odd choices in real intervals.
+- [UnitSupply](../ConductorCutoffs/UnitSupply.lean) gives `unit_error`. [UniformConstants](../ConductorCutoffs/UniformConstants.lean) fixes the common constants and thresholds. [LawMass](../ConductorCutoffs/LawMass.lean) bounds the multiplier on the two relevant events.
+- [Representations](../ConductorCutoffs/Representations.lean) proves `small_choice`, `rep_gain` and `reps_count`. [SharedIndex](../ConductorCutoffs/SharedIndex.lean) selects one common index in `shared_index`.
+
+Both upper bounds of Theorem 1.1, Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The counting argument for the lower bound of Theorem 1.1 is proved. The three examples and the transition and variational theorems remain open.
