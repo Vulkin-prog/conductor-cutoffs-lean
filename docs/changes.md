@@ -119,4 +119,16 @@ The same proof of the deficit identity works for all real `t` when `z>0` and `z+
 
 These are results on the continuous variational problem. The passage from sums over integers to that problem still requires Theorem 2.1.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §8 · Sharp constants for the entropy at fixed mass
+
+Write $P_c(r)$ for the maximum of the one-class entropy over all profiles of first moment at most one and mass $0<r<1$, and put $d=r-1/2$. The following strengthening concerns the continuous problem.
+
+$$\frac{81}{20}d^4\ \le\ 2-3d^2-P_c(r)\ \le\ 20d^4.$$
+
+Both constants are optimal. The left one is forced at the centre, and the right one is approached as the mass tends to zero or one. More precisely, the difference between the middle expression and the left side lies in $[0,(256/3)d^6]$. This gives the quartic coefficient and an explicit uniform remainder of order six in place of the local fourth-order error in v1.
+
+The proof first obtains strict decrease of $h_t$ by uniqueness of the maximizing measure. No Hessian computation is required. For $t>0$ the parameter $x=(1-\lambda_t)/(1+\lambda_t)$ belongs to $(0,1)$. Two polynomial estimates for $(1-x^2)\operatorname{arctanh}(x)/x$ give the global bounds. The other half follows by symmetry.
+
+The conditional theorem `Bounds.local_mass` identifies both iterated limits in Corollary 8.2 with $P_c$ for any monotone family satisfying the two bounds of Theorem 2.1. The proof of those arithmetic bounds for the article’s sums remains open. No priority claim is made.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -7,4 +7,4 @@ public import ConductorCutoffs.GridCover
 public import ConductorCutoffs.ComparisonUpper
 public import ConductorCutoffs.ComparisonLower
 public import ConductorCutoffs.PowerBlocks
-public import ConductorCutoffs.ProfileScale
+public import ConductorCutoffs.ProfileLimits
