@@ -9,3 +9,5 @@ public import ConductorCutoffs.ComparisonLower
 public import ConductorCutoffs.PowerBlocks
 public import ConductorCutoffs.ProfileLimits
 public import ConductorCutoffs.PrimeIntegral
+public import ConductorCutoffs.PrimeHarmonic
+public import ConductorCutoffs.EulerSecond
