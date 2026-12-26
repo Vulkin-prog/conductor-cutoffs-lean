@@ -40,4 +40,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [PrimaryRemoval](../ConductorCutoffs/PrimaryRemoval.lean), [DivisorDescent](../ConductorCutoffs/DivisorDescent.lean) and [Cover](../ConductorCutoffs/Cover.lean) prove the mean value inequality and the abstract grid bound `Grids.cover_bound`.
 - [CommonGrid](../ConductorCutoffs/CommonGrid.lean) and [GridCover](../ConductorCutoffs/GridCover.lean) prove (grid), (parseval) and a strengthening of Lemma 4.1 in `Grids.grid_cover`. The original choice of exponent appears in `Grids.lemma_grids`.
 
-Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open.
+- [Projection](../ConductorCutoffs/Projection.lean), [DyadicBlocks](../ConductorCutoffs/DyadicBlocks.lean) and [BlockForm](../ConductorCutoffs/BlockForm.lean) establish the equality of kernels and the exact reconstruction by dyads, including the vanishing criterion (dyads).
+- [BlockCauchy](../ConductorCutoffs/BlockCauchy.lean), [ProjectionEnergy](../ConductorCutoffs/ProjectionEnergy.lean) and [BlockEstimate](../ConductorCutoffs/BlockEstimate.lean) give (block) as `Proj.estimate`. [TauWeights](../ConductorCutoffs/TauWeights.lean), [BlockPrice](../ConductorCutoffs/BlockPrice.lean) and [BlockChoices](../ConductorCutoffs/BlockChoices.lean) establish the three choices of weights for §4.
+
+Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The weighted block bound in §3 is checked. The comparison, transition and variational theorems are open.

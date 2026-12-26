@@ -8,7 +8,7 @@ PDF SHA-256 · `dacf76bbde1c34fd05ecc0fcae5f9cdd42350dabe36e2363fa5938926a4b24e5
 
 The targets include the transition between the two cutoffs, the variational principle and the bounds on GCD matrices.
 
-Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open. No Palomar submission has been made for this work.
+Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The weighted block bound in §3 is checked. The comparison, transition and variational theorems are open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -25,4 +25,4 @@ The paper is by Brice Pouly. The Lean proofs were prepared with substantial assi
 
 The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies an elementary divisor bound, additive orthogonality and identities for Dirichlet characters. These arguments are independent of the zero results in that repository.
 
-The pinned dependency [KloostermanNumerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa) supplies the primitive character transform, induction of characters and the interval tree for §3.
+The pinned dependency [KloostermanNumerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa) supplies the character transforms, induction of characters, reconstruction and the interval tree for §3.

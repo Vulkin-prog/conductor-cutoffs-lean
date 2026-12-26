@@ -60,4 +60,10 @@ The weights on the right sum to $\log q$, and $\Lambda(1)=0$. Induction reduces 
 
 The change applies to the grid estimate. Other sources of logarithmic losses in the comparison theorem remain.
 
-Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §§3–4 · Block normalization and shared code
+
+The definitions of the two kernels are identified with the corresponding expressions in [KloostermanNumerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa), including nonunit first inputs and arbitrary representatives of the class. The existing additive inversion and induced-character Gauss bound then apply directly.
+
+The Lean blocks are $q$ times the blocks of the paper. They use the sign $\mathbf1_{d\le D}-\mathbf1_{f\le F}$, equal to the printed difference. The character support constraint $f\mid d$ is retained before summing over denominators. For $d\sim Y$, the cost in (block), after moving the normalization to the left, is explicitly bounded by $2Z^2R/Y$, with the common logarithmic allowance $Z$ of `FreeNumerator.Logs`. This $Z$ is independent of the multiplicative tilt of Lemma 3.2.
+
+Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The weighted block bound in §3 is checked. The comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
