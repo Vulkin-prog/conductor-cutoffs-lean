@@ -6,7 +6,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
 | 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 proved, 1.2 and 1.3 open |
-| 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
+| 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | 2.2 proved, 2.1 open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
 | 5 | Upper bounds with prescribed prime factors | `lem:Euler` | Open |
@@ -60,4 +60,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [PowerProducts](../ConductorCutoffs/PowerProducts.lean) and [PowerRatios](../ConductorCutoffs/PowerRatios.lean) prove uniqueness for $n^k+1$ on argument and value dyads. [PowerBlocks](../ConductorCutoffs/PowerBlocks.lean) proves `ShiftedPowers.power_blocks` and `ShiftedPowers.values_norm` uniformly for $k\ge 2$.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open.
+- [AffinityApprox](../ConductorCutoffs/AffinityApprox.lean) proves the approximation on a proper metric space. [ProfileDensity](../ConductorCutoffs/ProfileDensity.lean) uses the Radon–Nikodym derivative, and [ProfileTrial](../ConductorCutoffs/ProfileTrial.lean) treats profiles with a finite first moment.
+- [ProfileMoment](../ConductorCutoffs/ProfileMoment.lean) and [ProfileCompact](../ConductorCutoffs/ProfileCompact.lean) give `Profiles.inBudget_iff` and `Profiles.compact_budget`. [ProfileOutside](../ConductorCutoffs/ProfileOutside.lean) treats all other profiles. [ProfileDual](../ConductorCutoffs/ProfileDual.lean) proves Lemma 2.2 as `Profiles.dual` and `Profiles.entropy_usc`.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open.

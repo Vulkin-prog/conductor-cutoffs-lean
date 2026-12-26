@@ -107,4 +107,10 @@ $$
 
 Equal products now give the same product and sum of the two powers. This proves uniqueness of the unordered pair. In particular the restricted estimate with bounded second coefficients is uniform in $k$, including its implied constant. On a dyad of values the same uniformity holds for the unweighted GCD matrix. These are additions to the formalization and are separate from the published statements.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §2 · Weak profiles and the entropy formula
+
+The variational identity of Lemma 2.2 holds for arbitrary finite positive Borel measures on the closed half-line. The code includes singular measures and infinite first moments. It allows zero class intensities for this lemma. Weak compactness holds for every fixed upper bound on the first moment.
+
+The proof scales the positive test by dividing it by `u`. Both reference densities are then integrable on the whole half-line in the finite-moment case. A regularized ratio of square roots in `[ε,1/ε]` has pointwise excess at most `ε(a+b)` for densities `a,b`. On the singular part one takes `ε`. A single continuous approximation for the combined finite control measure suffices, with clipping after approximation and a prescribed limiting constant. This avoids the endpoint interpolation in the article. Outside the budget, a common compact truncation of `u` detects the excess even for divergent moments.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
