@@ -13,7 +13,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | Open |
-| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1–9.3 proved, 9.4 open |
+| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1–9.4 proved |
 | 10 | Examples for arbitrary lengths | Supporting argument | Proved, including the three examples |
 
 ## Verified components
@@ -54,4 +54,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [ConductorGain](../ConductorCutoffs/ConductorGain.lean), [MaximalRow](../ConductorCutoffs/MaximalRow.lean) and [ManyConductors](../ConductorCutoffs/ManyConductors.lean) give the second example. [PairedDenominators](../ConductorCutoffs/PairedDenominators.lean), [NonunitSpike](../ConductorCutoffs/NonunitSpike.lean), [Spikes](../ConductorCutoffs/Spikes.lean) and [SpikedRow](../ConductorCutoffs/SpikedRow.lean) give the third.
 - [ComparisonLower](../ConductorCutoffs/ComparisonLower.lean) proves (three) as `comparison_witness` for full rectangles and `comparison_lower` over the full class, completing Theorem 1.1.
 
-Theorems 1.1, 9.1 and 9.2 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems and Proposition 9.4 remain open.
+- [RatioEnergy](../ConductorCutoffs/RatioEnergy.lean), [GramCriterion](../ConductorCutoffs/GramCriterion.lean), [CofactorPair](../ConductorCutoffs/CofactorPair.lean) and [IncidenceNorm](../ConductorCutoffs/IncidenceNorm.lean) bound the incidence operator from either Gram matrix.
+- [PrimitiveSelection](../ConductorCutoffs/PrimitiveSelection.lean) and [PacketMajorant](../ConductorCutoffs/PacketMajorant.lean) construct the common majorant. [RestrictedAtoms](../ConductorCutoffs/RestrictedAtoms.lean), [AtomEstimate](../ConductorCutoffs/AtomEstimate.lean) and [IncidenceTransfer](../ConductorCutoffs/IncidenceTransfer.lean) bound each restricted block.
+- [RestrictedLayer](../ConductorCutoffs/RestrictedLayer.lean) proves `Restricted.Tsum_univ`. [RestrictedMean](../ConductorCutoffs/RestrictedMean.lean) and [RestrictedRegions](../ConductorCutoffs/RestrictedRegions.lean) assemble the bounds. [PolynomialBlocks](../ConductorCutoffs/PolynomialBlocks.lean) proves Proposition 9.4 in `Restricted.polynomial_blocks` and its bounded coefficient version in `Restricted.bounded_blocks`.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems are open.

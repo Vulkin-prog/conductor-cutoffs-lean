@@ -88,4 +88,11 @@ The formal bounds use the allowance $2^{21}\log(2X)$ from the previous formaliza
 - For $D>F$ the last construction uses the power of two in $(M,2M]$. With $q'$ the odd part of $q$, take the explicit class $(m_0+q')n_0$. An identity for cumulative divisor sums verifies the exact pairing of denominators $r$ and $2r$. In particular the convention on nonunit $m$ is used in this proof.
 - Taking the largest of the three witnesses proves the lower bound with absolute constant $\delta^6/2304$. A separate argument bounds the supremum using (first) at $p=1$. The formal statement of (three) includes positivity of the common threshold and constant. The large numerical threshold reflects the elementary choice of good conductors. No optimality is claimed for its value.
 
-Theorems 1.1, 9.1 and 9.2 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems and Proposition 9.4 remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §9 · Restricted projections in Proposition 9.4
+
+- The projection keeps an arbitrary set of conductors. The identity `Tsum_univ` checks the normalization and recovers the original discrepancy with all conductors included.
+- For each conductor choose a modulus maximizing the primitive energy after inclusion and exclusion. The large sieve on disjoint intervals applies to these choices simultaneously. This gives a common majorant without writing a sum over all tree nodes in its definition.
+- In both Gram matrices, the pair of complementary factors lies on one rational ray. Dividing by the common gcd gives its reduced numerator and denominator. Summing over the possible gcds and bounding the two coordinates separately yields the desired squared estimate by multiplication. No separate gcd and lcm matrix arguments are needed.
+- The proof gives an explicit logarithmic power for either ratio hypothesis. It includes a corollary for $|\beta_n|\le 1$, in particular signs. The numerical exponent is a convenient upper bound.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 3.1, 3.2, 4.1 and 9.3 are proved. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
