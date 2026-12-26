@@ -131,4 +131,10 @@ The proof first obtains strict decrease of $h_t$ by uniqueness of the maximizing
 
 The conditional theorem `Bounds.local_mass` identifies both iterated limits in Corollary 8.2 with $P_c$ for any monotone family satisfying the two bounds of Theorem 2.1. The proof of those arithmetic bounds for the article’s sums remains open. No priority claim is made.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §5 · Passing from prime classes to integrals
+
+The proof of (int-primes) uses the counting hypothesis in §2. For all primes together this hypothesis follows from Mathlib’s prime number theorem. Abel summation gives an estimate uniform in both endpoints. On a fixed logarithmic window, subdividing into intervals with small oscillation suffices for arbitrary continuous tests. On the tail, dyads starting at $A$ give an explicit bound of order $1/A$.
+
+This proves convergence of the full series, including its summability for sufficiently large $y$. It also allows a moving upper endpoint $y^{B(y)}$ for any $B(y)$ tending to infinity. The bound for the truncated sums from above is uniform even without a growth assumption.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -9,7 +9,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | 2.2 proved, 2.1 open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
-| 5 | Upper bounds with prescribed prime factors | `lem:Euler` | Open |
+| 5 | Upper bounds with prescribed prime factors | `lem:Euler` | (int-primes) proved, 5.1 open |
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | 8.1 open, 8.2 reduced to 2.1 |
@@ -70,4 +70,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [ProfileLog](../ConductorCutoffs/ProfileLog.lean), [ProfilePath](../ConductorCutoffs/ProfilePath.lean) and [ProfileQuartic](../ConductorCutoffs/ProfileQuartic.lean) yield the bounds. [ProfileEnvelope](../ConductorCutoffs/ProfileEnvelope.lean) proves `Profiles.symmetry`, `Profiles.quartic` and `Profiles.expansion`. [ProfileSharp](../ConductorCutoffs/ProfileSharp.lean) proves `Profiles.best_constants`.
 - [ProfileLimits](../ConductorCutoffs/ProfileLimits.lean) proves `Profiles.Bounds.local_mass`, `Profiles.Bounds.global` and `Profiles.Bounds.gap` under the open and closed bounds.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The transition and variational theorems are open.
+- [PrimeClasses](../ConductorCutoffs/PrimeClasses.lean) sets out the density hypothesis and `Primes.all_density`. [PrimeUniform](../ConductorCutoffs/PrimeUniform.lean) proves uniform estimates on logarithmic windows.
+- [PrimeContinuous](../ConductorCutoffs/PrimeContinuous.lean), [PrimeTail](../ConductorCutoffs/PrimeTail.lean) and [PrimeMoving](../ConductorCutoffs/PrimeMoving.lean) justify the continuous test functions and the tail. [PrimePrice](../ConductorCutoffs/PrimePrice.lean) gives `Primes.cost_convergence` and [PrimeIntegral](../ConductorCutoffs/PrimeIntegral.lean) gives `Primes.prime_integral`.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The transition and variational theorems are open.

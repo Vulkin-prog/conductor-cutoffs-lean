@@ -8,3 +8,4 @@ public import ConductorCutoffs.ComparisonUpper
 public import ConductorCutoffs.ComparisonLower
 public import ConductorCutoffs.PowerBlocks
 public import ConductorCutoffs.ProfileLimits
+public import ConductorCutoffs.PrimeIntegral
