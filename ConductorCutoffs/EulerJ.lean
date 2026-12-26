@@ -59,8 +59,8 @@ theorem sum_cost (hy : 1 < y) (n : ℕ) :
   rw [cost_large P W hy (mem_filter.mp hp).2,point]
   ring
 
-theorem J_cancel (hy : 1 < y) (hn : 0 < n) (hu : (n:ℝ) ≤ exp y) :
-    J (mainWeight P W y) n * perturb P W y n ≤ exp (W.z * S y + 4*rootMass y) := by
+theorem J_cancel_at {K : ℝ} (hy : 1 < y) (hn : 0 < n) (hu : (n:ℝ) ≤ exp (K*y)) :
+    J (mainWeight P W y) n * perturb P W y n ≤ exp (W.z * K * S y + 4*rootMass y) := by
   rw [perturb]
   refine (mul_le_mul_of_nonneg_right (J_estimate P W hy hn)
     (exp_pos _).le).trans ?_
@@ -79,8 +79,15 @@ theorem J_cancel (hy : 1 < y) (hn : 0 < n) (hu : (n:ℝ) ≤ exp y) :
   have hz := W.pos
   have h₂ := div_le_div_of_nonneg_right (div_le_div_of_nonneg_right
     (mul_le_mul_of_nonneg_left h₁ hz.le) hlog.le) hs.le
-  rw [mul_div_assoc W.z y,← S_sq hy,show W.z * S y^2 / S y = W.z * S y by field_simp] at h₂
+  have he : W.z * (K*y) / log y / S y = W.z * K * S y := by
+    rw [← mul_assoc,mul_div_assoc _ y,← S_sq hy]
+    field_simp
+  rw [he] at h₂
   linarith
+
+theorem J_cancel (hy : 1 < y) (hn : 0 < n) (hu : (n:ℝ) ≤ exp y) :
+    J (mainWeight P W y) n * perturb P W y n ≤ exp (W.z * S y + 4*rootMass y) := by
+  simpa only [mul_one] using J_cancel_at P W (K := 1) hy hn (by simpa only [one_mul] using hu)
 
 variable {ε : ℝ}
 
