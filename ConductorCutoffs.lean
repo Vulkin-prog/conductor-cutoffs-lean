@@ -35,3 +35,5 @@ public import ConductorCutoffs.ModulusProbability
 public import ConductorCutoffs.EigenvectorExistence
 public import ConductorCutoffs.EigenvectorConcentration
 public import ConductorCutoffs.PrimeDistribution
+public import ConductorCutoffs.Corollaries
+public import ConductorCutoffs.ModuloFour

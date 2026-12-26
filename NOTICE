@@ -17,3 +17,11 @@ Original notices and attributions are preserved in that dependency.
 The large sieve proofs in PrimitiveGrids and CommonGrid adapt
 FreeNumerator/Farey.lean to families with a prescribed common divisor
 or a prescribed common multiple.
+
+The comparison files reproduce definitions from the two pinned
+dependencies and add independent statements for this paper.
+The scripts in scripts/ adapt the Apache-2.0 verification tools of
+KloostermanNumerators to the present namespace and proof layout.
+The workflow adapts the manual invocation of PalomarSubmission.
+The proofs of the asymptotics for ordinary primes and reduced residue
+classes use Mathlib's NumberTheory/LSeries/WeakPNT.lean (v4.37.1).

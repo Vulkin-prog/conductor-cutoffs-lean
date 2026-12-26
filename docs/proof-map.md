@@ -1,7 +1,7 @@
 # Proof map for cutoffs
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25615320).
-An open section may contain checked intermediate results. Its full statement is still pending.
+The [comparison table](statements.md) lists the separate principal claims and links to their proofs.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
@@ -132,4 +132,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Both formulas in (distribution)](../ConductorCutoffs/PrimeDistribution.lean) · `Concentration.law_moduli` and `Concentration.law_indices`. The [sampling statement](../ConductorCutoffs/CutProbability.lean), [arithmetic statistics](../ConductorCutoffs/CutReadout.lean) and [two integrals](../ConductorCutoffs/CutIntegrals.lean) separate the two limits and their common justification.
 
-All 19 numbered results have Lean proofs. The two probability limits in §2 hold for both sampling laws, with exponential tails for fixed deviations. Work on the independent statement audit is in progress.
+- [Explicit corollaries](../ConductorCutoffs/Corollaries.lean) · `full_lower` gives the full rectangle version of Theorem 1.1. `Profiles.parametrization` states the parameter range and the value of the entropy curve.
+
+- [Prime progressions](../ConductorCutoffs/Progressions.lean) · `Primes.progression_density` and `Primes.progressions` instantiate §2 on reduced residue classes. [Modulo four](../ConductorCutoffs/ModuloFour.lean) · `Primes.share_four`, `Primes.matrix_four` and `Primes.moment_four` prove the example with both conventions for 2.
+
+The 19 numbered statements are proved in the library. There are 45 independent comparison targets. The [comparison table](statements.md) distinguishes the two lists.

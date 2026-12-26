@@ -1,6 +1,6 @@
 name = "ConductorCutoffs"
 version = "0.1.0"
-defaultTargets = ["ConductorCutoffs"]
+defaultTargets = ["CutoffsSolution"]
 
 [[require]]
 name = "mathlib"
@@ -19,4 +19,12 @@ rev = "10eb0438cc093ea16e70c6c03ead90046f72bcfa"
 
 [[lean_lib]]
 name = "ConductorCutoffs"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "CutoffsChallenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "CutoffsSolution"
 leanOptions = { autoImplicit = false }

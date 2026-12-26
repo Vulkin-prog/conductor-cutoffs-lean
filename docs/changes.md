@@ -117,7 +117,7 @@ The proof scales the positive test by dividing it by `u`. Both reference densiti
 
 The same proof of the deficit identity works for all real `t` when `z>0` and `z+t>0`. This covers the parameter range needed later for the mass constraint. The singular and absolutely continuous parts are treated separately, using the exact first moment of the proposed maximizer. The resulting gap is uniform over any closed set missing it. The cost integral and its scaling in the total intensity are evaluated separately.
 
-These are results on the continuous variational problem. The passage from sums over integers to that problem still requires Theorem 2.1.
+These are results on the continuous variational problem. Theorem 2.1, proved separately for each model, justifies passage from sums over integers to this continuous problem.
 
 ## §8 · Sharp constants for the entropy at fixed mass
 
@@ -329,4 +329,15 @@ For the matrix, the proof includes positive semidefiniteness as a complex matrix
 
 Both prime-factor statistics use the multiplicity in the factorization of the sampled integer, with strict lower endpoint y and inclusive upper endpoint `y^B`. Compact continuous functions on each side of the indicator justify testing on the closed interval. At zero tilt the exact integrals give the fractions `(1-1/B²)/2` and `1-1/B` multiplied by each class's share of the total prime density. The result includes B = 1. For every fixed positive tolerance, both tail probabilities decay exponentially on the scale S.
 
-All 19 numbered results have Lean proofs. The two probability limits in §2 hold for both sampling laws, with exponential tails for fixed deviations. Work on the independent statement audit is in progress. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §2 · Reduced residue classes
+
+The PNT for arithmetic progressions in Mathlib supplies the counting
+hypothesis for any collection of distinct reduced residue classes.
+The example after (distribution) is proved separately for the two odd
+residues modulo four, with the option of assigning 2 to the first set.
+For primes in the class 1 alone, both the spectral norm and the second
+moment have the factor √2 in their logarithms.
+
+## Scope of verification
+
+The 19 numbered statements are proved in the library. There are 45 independent comparison targets. The [comparison table](statements.md) distinguishes the two lists. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

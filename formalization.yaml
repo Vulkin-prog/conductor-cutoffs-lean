@@ -1,0 +1,136 @@
+version: v0.4
+project:
+  name: Conductor cutoffs, additive frequencies and GCD matrices
+  description: >-
+    We compare two truncations of a bilinear sum over mn congruent to a
+    reduced residue modulo q. One removes Dirichlet characters of small
+    conductor. The other removes additive frequencies of small reduced
+    denominator after division by n. We give upper and lower bounds with
+    separate cutoffs and arbitrary lengths. With lengths V and V², both
+    cutoffs V, V^(1+δ) ≤ Q ≤ V³ for fixed δ > 0, and a fixed nonzero
+    residue, normalize the difference by Q/V^(5/2). For q in (Q, 2Q]
+    coprime to that residue the logarithm of the maximal second moment
+    of this quantity, using denominator Q, is asymptotic to
+    2√(log V / log log V). This holds even for common signs with small
+    Fourier transforms. We determine the transition from smaller orders
+    and prove a variational principle for prime factor profiles, also for
+    the norm of the matrix with entries gcd(d,e)/√(de) on (V/2,V].
+    Separately, a bound D on the multiplicity of each ratio other than
+    one gives a norm bound of order √D on dyadic sets. We obtain bounded
+    norms on the positive values of fixed integer polynomials with positive
+    leading coefficient and two distinct complex roots on large dyadic
+    intervals of arguments.
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11L05, 11N35, 11N37, 11A05]
+sources:
+  - title: Conductor cutoffs, additive frequencies and GCD matrices
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25615320
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1, 1.2, 2.1, 9.1 and 9.2, Corollaries
+      1.3 and 8.2, Proposition 9.4 and the supporting lemmas in Sections 2–9.
+    license: CC-BY-4.0
+    note: >-
+      The proofs include different arguments for the grid estimate,
+      the lower bounds, the passage from coefficients to signs and the
+      multiplicity of polynomial ratios. See docs/changes.md and the
+      two maps in docs for the precise scope.
+  - title: Kloosterman fractions with a free numerator and convolutions in arbitrary residue classes
+    authors: [Brice Pouly]
+    id: https://doi.org/10.5281/zenodo.25572690
+    type: paper
+    relationship: background
+    location: Section 11.
+    note: >-
+      An earlier conductor and denominator comparison. The present work
+      keeps both cutoffs, allowing arbitrary lengths.
+  - title: The large sieve
+    authors: [H. L. Montgomery, R. C. Vaughan]
+    id: https://doi.org/10.1112/S0025579300004708
+    type: paper
+    relationship: background
+    note: The needed estimates are proved by finite sampling.
+  - title: On a problem of K. Zarankiewicz
+    authors: [T. Kővári, V. T. Sós, P. Turán]
+    id: https://doi.org/10.4064/cm-3-1-50-57
+    type: paper
+    relationship: background
+    note: The counting method in Section 9 uses nonuniform bounds on common neighbours.
+  - title: Paucity phenomena for polynomial products
+    authors: [V. Y. Wang, M. W. Xu]
+    id: https://doi.org/10.1112/blms.13095
+    type: paper
+    relationship: background
+    note: Background on repeated ratios of polynomial values.
+  - title: "An arithmetical mapping and applications to Ω-results for the Riemann zeta function"
+    authors: [T. Hilberdink]
+    id: https://doi.org/10.4064/aa139-4-3
+    type: paper
+    relationship: background
+    note: Related bounds for the matrix on all indices up to a given point.
+related_formalizations:
+  - id: https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+    relationship: builds-on
+    note: >-
+      Pinned proof library for characters, denominator sums, interval
+      decompositions and the large sieve. PrimitiveGrids and CommonGrid
+      adapt the sampling argument in FreeNumerator/Farey. The comparison
+      files restate the necessary definitions. The local verification
+      scripts also adapt the checks of that project.
+  - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+    relationship: builds-on
+    note: >-
+      Pinned proof library for character identities, sampling and
+      elementary number theory. No assertion on Dirichlet zeros is needed.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization of this paper with
+        one public entry, explicit dependencies and a record of changes.
+        Codex developed the proofs, adapted earlier code and prepared
+        the comparison files, documentation, tests and metadata.
+  notes: >-
+    The original paper discloses substantial AI assistance in its research
+    and exposition. No independent human verification is claimed.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared quantifiers, domains, normalizations and dependence
+    on the parameters with the first edition, checked both presentations
+    of the statements and followed the proof dependencies.
+scope: >-
+  The 45 comparison targets in the Cutoffs namespace include the principal
+  theorems, the sampling laws, the dual formula, sharp fourth-order bounds
+  for the one-class profile and uniform bounds for shifted powers n^k + 1
+  with k at least two. The library proves all 19 numbered statements.
+  The permitted axioms are propext, Classical.choice and Quot.sound.
+known_gaps:
+  - >-
+    Lemmas 5.1, 6.1, 7.1–7.3 and 8.1 are proved in the library and are
+    outside the list of separate comparison targets. The two maps in
+    docs distinguish these roles.
+  - >-
+    The general profile theorem takes pairwise disjoint prime sets with
+    their stated counting asymptotics. Ordinary primes and reduced residue
+    classes are covered by Mathlib's prime number theorems. The sign
+    construction chooses the coefficients even on the prime support.
+    It gives no distribution estimate for a prescribed sequence of prime weights.
