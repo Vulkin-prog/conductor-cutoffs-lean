@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 and 1.2 proved, 1.3 open |
+| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1–1.3 proved |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | 2.1 and 2.2 proved |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
@@ -126,4 +126,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Fixed orders](../ConductorCutoffs/TransitionFixed.lean) · `Transition.fixed` and `Transition.fixed_lower` complete 1.2, using the [zero-profile construction](../ConductorCutoffs/SignPolynomial.lean) and [the exact scaling of the moment](../ConductorCutoffs/TransitionScale.lean).
 
-Theorems 1.1, 1.2, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Corollary 1.3 remains open.
+- [Longer lengths](../ConductorCutoffs/TransitionFailure.lean) · `Transition.larger` (1.3) uses exactly the integer V, ceiling, square-root scale and original error moment. See also [the exponential excess](../ConductorCutoffs/TransitionLonger.lean), valid over the full interval of permitted lengths.
+
+All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. Work on the probability consequences in §2 and the independent statement audit is in progress.

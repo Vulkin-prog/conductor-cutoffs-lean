@@ -8,7 +8,7 @@ PDF SHA-256 · `dacf76bbde1c34fd05ecc0fcae5f9cdd42350dabe36e2363fa5938926a4b24e5
 
 The targets include the transition between the two cutoffs, the variational principle and the bounds on GCD matrices.
 
-Theorems 1.1, 1.2, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Corollary 1.3 remains open. No Palomar submission has been made for this work.
+All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. Work on the probability consequences in §2 and the independent statement audit is in progress. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
