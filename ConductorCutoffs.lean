@@ -14,3 +14,4 @@ public import ConductorCutoffs.EulerSecond
 public import ConductorCutoffs.EulerLemma
 public import ConductorCutoffs.GramUpper
 public import ConductorCutoffs.TiltedBoundary
+public import ConductorCutoffs.TransitionConsequences
