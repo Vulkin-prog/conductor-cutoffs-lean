@@ -171,4 +171,16 @@ The resonator computation keeps separate local tilts on the first integer and on
 
 For a fixed lower bound on the leading prime sum, every strictly smaller exponential rate is retained by a single set of indices, with the original normalization. The theorem allows the set of bounded tests to depend on y, subject to a fixed cardinality bound. For primes up to y^B and quotient cutoff exp(σy) the power saving is explicit, c = σ/(8B). The peak bound has no residual error once log y exceeds the square of the fixed local amplitude bound. Instantiating these inputs for an arbitrary profile is a separate step.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The selection estimates of §6 are proved for resonator inputs with prescribed size, gain and additive constraints. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §6 · Profiles on a finite mesh
+
+A bounded first moment makes weak neighborhoods testable by finitely many
+bounded continuous probes, even after multiplication by admissible integers
+of sufficiently small additional empirical mass. On each interval the
+Cauchy–Schwarz inequality against logarithmic measure bounds the original
+affinity by the geometric mean of the full cell mass and the reference
+mass. This directly accommodates atoms, including an atom at 1. Target
+intervals are left closed and prime intervals are right closed. The
+oscillation estimate covers both endpoints. These estimates replace the
+approximation in L¹ by a one-sided estimate adapted to the lower bound.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The selection estimates of §6 are proved for resonator inputs with prescribed size, gain and additive constraints. The cell estimates include arbitrary singular mass. The lower bounds for the transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

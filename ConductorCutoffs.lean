@@ -16,3 +16,5 @@ public import ConductorCutoffs.GramUpper
 public import ConductorCutoffs.TiltedBoundary
 public import ConductorCutoffs.TransitionConsequences
 public import ConductorCutoffs.ResonatorSelection
+public import ConductorCutoffs.ProfileMeshTests
+public import ConductorCutoffs.EmpiricalProbes
