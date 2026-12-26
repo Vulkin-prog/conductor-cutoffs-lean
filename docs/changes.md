@@ -251,4 +251,24 @@ deterministic error. The bounds hold simultaneously for the expectations
 at every real frequency. Selecting signs with a uniform Fourier bound
 requires the separate argument in §8.
 
-Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1, 6.1, 7.1, 7.2 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The pointwise weights of §6 work for piecewise continuous densities. The cell estimates include arbitrary singular mass. The selection conclusion needed for the open-set lower bounds holds at every strict entropy threshold, using logarithmic cell weights. Both halves of the matrix assertion of Theorem 2.1 are proved, including varying Möbius sign choices. The deterministic error in §7 retains the power saving from the selection step. The finite sign moment estimates and a conditional first-moment lower bound are checked. The truncation and the two Fourier estimates are proved uniformly in the frequency. The projection lower bound and the remaining transition results are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Main coefficient in the discrepancy
+
+The proof of (RR) evaluates two conductor fibers on the full common
+modulus. A character on that level vanishes on the nonunits. The
+calculation retains the factor $\varphi(q)/q$ on the diagonal. For
+the error it suffices to show that a simultaneous progression has
+at most one representative in a period, even when it is empty.
+The resulting bound is $2rf\,\tau([q,f])$.
+
+The proof of Lemma 7.3 uses $q\le\varphi(q)\tau(q)$, by the divisor
+sum for $\varphi$ and divisibility of the totients. For nonunit $m$
+it counts additive frequencies with denominator $d$ using the multiples
+of $q/d$. This bypasses the permutation of the Ramanujan sum. There
+are at most five discarded prime indices when $q\le e^{5y}$. The
+normalized squared error in §8 is uniform in $q$, with an explicit
+$V^{\theta-1+2\varepsilon}$ bound for sufficiently large $V$.
+The conditional moment argument now acts directly on the discrepancy
+and the main coefficient. The auxiliary cancellation example (m-cancel)
+is separate from this proof.
+
+Theorems 1.1, 9.1 and 9.2, Proposition 9.4 and Lemmas 2.2, 3.1, 3.2, 4.1, 5.1, 6.1, 7.1–7.3 and 9.3 are proved. The applications of Proposition 9.4 extend to every integer power shifted by one, of degree at least two. The unique entropy maximizer, the deficit identity and the strict gap off the optimizer are checked for every real tilt. The continuous entropy at fixed mass also satisfies a sharp global quartic enclosure. The prime sum in §5 is proved for the full series and for moving endpoints. The three Euler estimates hold simultaneously, with the second cost uniform over bounded perturbations. The closed-set upper bound of Theorem 2.1 holds for both the GCD matrix and the projection moments. The tilted second moment and the general-length estimate in §5 are also proved. The pointwise weights of §6 work for piecewise continuous densities. The cell estimates include arbitrary singular mass. The selection conclusion needed for the open-set lower bounds holds at every strict entropy threshold, using logarithmic cell weights. Both halves of the matrix assertion of Theorem 2.1 are proved, including varying Möbius sign choices. The deterministic error in §7 retains the power saving from the selection step. The finite sign moment estimates and a conditional first-moment lower bound are checked. The truncation and the two Fourier estimates are proved uniformly in the frequency. The main coefficient error is uniform in each modulus and the conditional lower bound now applies to the actual discrepancy. The projection lower bound and the remaining transition results are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

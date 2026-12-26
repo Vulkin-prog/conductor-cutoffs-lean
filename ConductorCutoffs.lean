@@ -24,3 +24,4 @@ public import ConductorCutoffs.GramLower
 public import ConductorCutoffs.PrimitivePointwise
 public import ConductorCutoffs.SignCondition
 public import ConductorCutoffs.SignFourier
+public import ConductorCutoffs.SignCoefficient
