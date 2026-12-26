@@ -21,3 +21,4 @@ public import ConductorCutoffs.EmpiricalProbes
 public import ConductorCutoffs.ProfileSelection
 public import ConductorCutoffs.RegularSelection
 public import ConductorCutoffs.GramLower
+public import ConductorCutoffs.PrimitivePointwise
