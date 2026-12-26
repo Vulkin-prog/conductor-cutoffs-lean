@@ -8,7 +8,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | Open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
-| 4 | A cover by common grids | `lem:grids` | Open |
+| 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
 | 5 | Upper bounds with prescribed prime factors | `lem:Euler` | Open |
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
@@ -37,4 +37,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [SieveWeights](../ConductorCutoffs/SieveWeights.lean) defines the zero extension, $E,D_1,D_2$ and proves the squarefree identity. [WeightedLifts](../ConductorCutoffs/WeightedLifts.lean), [CofactorAverage](../ConductorCutoffs/CofactorAverage.lean) and [FixedSieve](../ConductorCutoffs/FixedSieve.lean) establish (induction) on a common interval.
 - [MovingSieve](../ConductorCutoffs/MovingSieve.lean) treats moving disjoint intervals. [InductionSieve](../ConductorCutoffs/InductionSieve.lean) finishes Lemma 3.2 in `Sieve.induction_one` and `Sieve.induction_tau`.
 
-Lemmas 3.1, 3.2 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open.
+- [PrimaryRemoval](../ConductorCutoffs/PrimaryRemoval.lean), [DivisorDescent](../ConductorCutoffs/DivisorDescent.lean) and [Cover](../ConductorCutoffs/Cover.lean) prove the mean value inequality and the abstract grid bound `Grids.cover_bound`.
+- [CommonGrid](../ConductorCutoffs/CommonGrid.lean) and [GridCover](../ConductorCutoffs/GridCover.lean) prove (grid), (parseval) and a strengthening of Lemma 4.1 in `Grids.grid_cover`. The original choice of exponent appears in `Grids.lemma_grids`.
+
+Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open.

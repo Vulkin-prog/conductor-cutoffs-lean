@@ -44,4 +44,20 @@ For moduli with common divisor $d$, the common grid of two reduced fractions has
 
 The allowed set can be any divisor-closed support. Extend the weight by zero using `restrict_weight`. The proofs permit dropping further moduli from the outer sum and allow $k=1$ in the weighted case. The printed range $k\ge2$ follows directly.
 
-Lemmas 3.1, 3.2 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §4 · Removing the logarithmic loss from Lemma 4.1
+
+For $\varepsilon\ge 0$, $a\ge 2$ integral and $2^a\varepsilon\ge1$, the Lean proof gives
+$$\mathcal A_q(Y,\tau^a)\le (56M+8Yq^\varepsilon)M.$$
+It also works for arbitrary pairwise disjoint coefficient sets in the dyad. This removes the factor $\log(2q)$ and allows a smaller exponent than $\lceil4/\varepsilon\rceil$.
+
+Here is the arithmetic argument. For $F\ge0$ supported up to $U\ge1$, let
+$$B(q)=\sum_{d\mid q}F(d)\tau(q/d)^{-a}.$$
+If $p^v\parallel s$ with $v\ge1$, removing this entire component multiplies $\tau(s)^{-a}$ by $(v+1)^a\ge 2^a v$. Weighting by $\log p$ and extending the sum to all prime powers gives
+$$2^a\log s\ \tau(s)^{-a}\le\sum_{t\mid s}\Lambda(t)\tau(s/t)^{-a}.$$
+When $q>Uq^\varepsilon$, every contributing $s=q/d$ satisfies $2^a\log s\ge\log q$. Thus
+$$\log q\ B(q)\le\sum_{t\mid q}\Lambda(t)B(q/t).$$
+The weights on the right sum to $\log q$, and $\Lambda(1)=0$. Induction reduces the bound to the largest unweighted grid sum at a divisor $l\mid q$ with $l\le Uq^\varepsilon$. Take $U=2Y$ and apply the large sieve on this single grid, where the spacing is at least $1/l$. For $2Y<1$ the dyad is empty.
+
+The change applies to the grid estimate. Other sources of logarithmic losses in the comparison theorem remain.
+
+Lemmas 3.1, 3.2, 4.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

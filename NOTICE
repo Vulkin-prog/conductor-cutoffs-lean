@@ -14,5 +14,6 @@ Original notices and attributions are preserved in that dependency.
 Targeted imports from Brice Pouly’s KloostermanNumerators (Apache-2.0).
 https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
 Original notices and attributions are preserved in that dependency.
-The large sieve proof in PrimitiveGrids adapts FreeNumerator/Farey.lean
-to moduli with a prescribed divisor and a shorter common grid.
+The large sieve proofs in PrimitiveGrids and CommonGrid adapt
+FreeNumerator/Farey.lean to families with a prescribed common divisor
+or a prescribed common multiple.
