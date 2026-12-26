@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 proved, 1.2 near two proved, fixed orders and 1.3 open |
+| 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | 1.1 and 1.2 proved, 1.3 open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | 2.1 and 2.2 proved |
 | 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Proved with a stronger bound |
@@ -124,4 +124,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Projection principle](../ConductorCutoffs/TransitionLower.lean) · `Transition.variational` (2.1), `Transition.near_two` (1.2, varying order) and `Transition.local_mass` (8.2). See [domain specifications](../ConductorCutoffs/TransitionDomain.lean) and [the lower estimate at extended lengths](../ConductorCutoffs/SignLower.lean). The finite-set witnesses are in [SignWitness](../ConductorCutoffs/SignWitness.lean).
 
-Theorems 1.1, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Theorem 1.2 is proved for orders approaching two. Its fixed-order bounds and Corollary 1.3 remain open.
+- [Fixed orders](../ConductorCutoffs/TransitionFixed.lean) · `Transition.fixed` and `Transition.fixed_lower` complete 1.2, using the [zero-profile construction](../ConductorCutoffs/SignPolynomial.lean) and [the exact scaling of the moment](../ConductorCutoffs/TransitionScale.lean).
+
+Theorems 1.1, 1.2, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Corollary 1.3 remains open.

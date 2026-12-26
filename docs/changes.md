@@ -311,4 +311,8 @@ The complete variational principle holds for either the GCD matrix or the projec
 
 On the boundary, the ranges of moduli, required Möbius sign and permitted support can all vary along the limiting filter. The normalization is always by Q. In addition to both sign classes, the results hold for any intermediate class containing the common signs on a permitted support. This gives (near-two) for the actual supremum, as well as equality of the inner lower and upper limiting exponents after the width of the mass band tends to zero.
 
-Theorems 1.1, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Theorem 1.2 is proved for orders approaching two. Its fixed-order bounds and Corollary 1.3 remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §1 · One polynomial lower bound across the entire range of orders
+
+Take the singleton resonator at 1. The transfer and the bounds on the mean and maximum of the squared main coefficients now give a single lower bound `k/y^10` for the squared moment, valid simultaneously for all orders in [1,2]. The same conclusion holds for every fixed family of prime classes of positive density considered in the paper. At orders below two the upper bound is `7 (2^23 y)^firstLoss(p)`, with the loss exponent specified in the comparison proof. The threshold on y is uniform even as p approaches two. The upper exponent still depends on p.
+
+Theorems 1.1, 1.2, 2.1, 9.1 and 9.2, Proposition 9.4, Corollary 8.2 and all eleven numbered lemmas are proved. Corollary 1.3 remains open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
