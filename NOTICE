@@ -1,0 +1,8 @@
+Conductor cutoffs, additive frequencies and GCD matrices
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25615320
+https://hexagonmath.org/2612.07397v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
