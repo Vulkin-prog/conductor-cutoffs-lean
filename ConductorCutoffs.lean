@@ -22,3 +22,4 @@ public import ConductorCutoffs.ProfileSelection
 public import ConductorCutoffs.RegularSelection
 public import ConductorCutoffs.GramLower
 public import ConductorCutoffs.PrimitivePointwise
+public import ConductorCutoffs.SignCondition
