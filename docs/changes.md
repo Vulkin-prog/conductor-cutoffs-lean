@@ -325,4 +325,8 @@ For every closed set missing the optimizer, the fraction of weight there is at m
 
 For the matrix, the proof includes positive semidefiniteness as a complex matrix and existence of a normalized top eigenvector on every nonempty positive index set. Every such eigenvector satisfies the stated concentration bound. The finite estimate compares the squared mass of the restriction to the ratio of the two spectral norms.
 
-All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. The exponential concentration conclusions of §2 are checked. The explicit two prime-factor limits and the independent statement audit are in progress. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §2 · The two distribution formulas
+
+Both prime-factor statistics use the multiplicity in the factorization of the sampled integer, with strict lower endpoint y and inclusive upper endpoint `y^B`. Compact continuous functions on each side of the indicator justify testing on the closed interval. At zero tilt the exact integrals give the fractions `(1-1/B²)/2` and `1-1/B` multiplied by each class's share of the total prime density. The result includes B = 1. For every fixed positive tolerance, both tail probabilities decay exponentially on the scale S.
+
+All 19 numbered results have Lean proofs. The two probability limits in §2 hold for both sampling laws, with exponential tails for fixed deviations. Work on the independent statement audit is in progress. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

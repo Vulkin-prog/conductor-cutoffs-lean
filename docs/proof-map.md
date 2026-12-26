@@ -130,4 +130,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Concentration of moduli](../ConductorCutoffs/ModulusProbability.lean) · `Concentration.moduli`. [Complex matrix](../ConductorCutoffs/EigenvectorExistence.lean) · `Concentration.positive`, `Concentration.exists_top`. [Concentration of indices](../ConductorCutoffs/EigenvectorConcentration.lean) · `Concentration.indices` and the [finite restriction inequality](../ConductorCutoffs/EigenvectorBounds.lean).
 
-All 19 numbered results have Lean proofs. The uniform transition estimates include both sign classes. The exponential concentration conclusions of §2 are checked. The explicit two prime-factor limits and the independent statement audit are in progress.
+- [Both formulas in (distribution)](../ConductorCutoffs/PrimeDistribution.lean) · `Concentration.law_moduli` and `Concentration.law_indices`. The [sampling statement](../ConductorCutoffs/CutProbability.lean), [arithmetic statistics](../ConductorCutoffs/CutReadout.lean) and [two integrals](../ConductorCutoffs/CutIntegrals.lean) separate the two limits and their common justification.
+
+All 19 numbered results have Lean proofs. The two probability limits in §2 hold for both sampling laws, with exponential tails for fixed deviations. Work on the independent statement audit is in progress.

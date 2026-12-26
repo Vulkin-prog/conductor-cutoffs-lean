@@ -34,3 +34,4 @@ public import ConductorCutoffs.TransitionFailure
 public import ConductorCutoffs.ModulusProbability
 public import ConductorCutoffs.EigenvectorExistence
 public import ConductorCutoffs.EigenvectorConcentration
+public import ConductorCutoffs.PrimeDistribution
