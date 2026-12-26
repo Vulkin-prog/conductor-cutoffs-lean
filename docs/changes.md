@@ -34,4 +34,14 @@ This identity lets us compare the two expansions after summing over **all** deno
 
 This proof bypasses the induced Gauss sum calculation for this lemma. Separate estimates of the blocks are still needed later in the paper. The unit hypothesis on $mn$ is retained.
 
-Lemmas 3.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The remaining conductor estimates, including Proposition 9.4, are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §3 · A smaller moment for the divisor-weighted sieve
+
+The little-divisor inequality used in Lemma 3.2 admits the stronger bound
+$$\tau(f)\le 2^{k-1}\sum_{d\mid f,\ d^k\le f}\tau(d)^k\qquad (k\ge 1).$$
+For a divisor $t$ with $t^k>f$, take the largest $d\mid t$ with $d^k\le f$ and a prime $p\mid t/d$. Then $(dp)^k>f$ and $\tau(dp)\le 2\tau(d)$. If $t^k\le f^{j+1}$, the remaining factor $t/(dp)$ has $k$-th power at most $f^j$. The last factor lies below the threshold already. This replaces the exponent $2k-1$ and the coefficient $2^k$ in the printed bound. Both versions are checked.
+
+For moduli with common divisor $d$, the common grid of two reduced fractions has denominator at most $4R^2/d$. Using the smaller moment above gives a logarithmic exponent $2^k$ for the primitive estimate. The binary interval tree costs two further powers. The final induced bounds have explicit constants, with $1+\log(2X)$ as the logarithmic factor and exponents $2$ and $2^k+2$. The dependence on the two weights is isolated in $D_1D_2$.
+
+The allowed set can be any divisor-closed support. Extend the weight by zero using `restrict_weight`. The proofs permit dropping further moduli from the outer sum and allow $k=1$ in the weighted case. The printed range $k\ge2$ follows directly.
+
+Lemmas 3.1, 3.2 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

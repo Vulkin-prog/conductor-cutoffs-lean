@@ -7,7 +7,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | --- | --- | --- | --- |
 | 1 | Two cutoffs in a bilinear sum | `th:comparison`, `th:transition`, `cor:larger` | Open |
 | 2 | The distribution of the prime factors | `th:variational`, `lem:dual` | Open |
-| 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 proved, 3.2 open |
+| 3 | Conductor and denominator blocks | `lem:law`, `lem:induction` | 3.1 and 3.2 proved |
 | 4 | A cover by common grids | `lem:grids` | Open |
 | 5 | Upper bounds with prescribed prime factors | `lem:Euler` | Open |
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
@@ -33,4 +33,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [BernoulliPrimes](../ConductorCutoffs/BernoulliPrimes.lean) and [DivisorProfile](../ConductorCutoffs/DivisorProfile.lean) give the probability on subsets of primes and its cumulative masses.
 - [AdditiveBlocks](../ConductorCutoffs/AdditiveBlocks.lean) and [ConductorBlocks](../ConductorCutoffs/ConductorBlocks.lean) prove the two cumulative identities. [Law](../ConductorCutoffs/Law.lean) separates the exact denominators in `law_exact` and proves Lemma 3.1 in `kernel_law`.
 
-Lemmas 3.1 and 9.3 and Theorems 9.1 and 9.2 are proved. The remaining conductor estimates, including Proposition 9.4, are open.
+- [SmallDivisors](../ConductorCutoffs/SmallDivisors.lean) proves both `little_divisor_strong` and the original `little_divisor`. [PrimitiveGrids](../ConductorCutoffs/PrimitiveGrids.lean) and [PrimitiveWeight](../ConductorCutoffs/PrimitiveWeight.lean) prove the two versions of (primitive).
+- [SieveWeights](../ConductorCutoffs/SieveWeights.lean) defines the zero extension, $E,D_1,D_2$ and proves the squarefree identity. [WeightedLifts](../ConductorCutoffs/WeightedLifts.lean), [CofactorAverage](../ConductorCutoffs/CofactorAverage.lean) and [FixedSieve](../ConductorCutoffs/FixedSieve.lean) establish (induction) on a common interval.
+- [MovingSieve](../ConductorCutoffs/MovingSieve.lean) treats moving disjoint intervals. [InductionSieve](../ConductorCutoffs/InductionSieve.lean) finishes Lemma 3.2 in `Sieve.induction_one` and `Sieve.induction_tau`.
+
+Lemmas 3.1, 3.2 and 9.3 and Theorems 9.1 and 9.2 are proved. The main comparison, transition and variational theorems are open.
