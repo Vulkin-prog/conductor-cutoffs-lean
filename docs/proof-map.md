@@ -13,7 +13,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | Selecting indices for the lower bounds | `lem:select` | Open |
 | 7 | Realizing the weights in a fixed class | `lem:pointwise`, `lem:fourier`, `lem:main-coeff` | Open |
 | 8 | From the random coefficients to signs | `lem:transfer`, `cor:profile` | Open |
-| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1 proved, remaining results open |
+| 9 | Bounded ratio multiplicities | `th:ratios`, `th:poly`, `lem:ratio`, `pr:poly-block` | 9.1 and 9.3 proved, 9.2 and 9.4 open |
 | 10 | Examples for arbitrary lengths | Supporting argument | Open |
 
 ## Verified components
@@ -24,4 +24,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Threshold](../ConductorCutoffs/Threshold.lean) proves the eighth-power bound on the height counts. [CrossRatios](../ConductorCutoffs/CrossRatios.lean) gives (cross-ratios) as `RatioBound.cross`.
 - [Operator](../ConductorCutoffs/Operator.lean) lifts rectangle bounds to the Euclidean operator norm. [Ratios](../ConductorCutoffs/Ratios.lean) finishes Theorem 9.1 with `RatioBound.height_norm` and `RatioBound.gcd_norm`.
 
-Theorem 9.1 is proved. The polynomial specialization and the conductor estimates remain open.
+- [ShiftedPower](../ConductorCutoffs/ShiftedPower.lean) and [Determinant](../ConductorCutoffs/Determinant.lean) bound the shifted determinant, and [AffineRoots](../ConductorCutoffs/AffineRoots.lean) excludes a polynomial identity on a line.
+- [Lattice](../ConductorCutoffs/Lattice.lean) counts solutions on the lines. [PolynomialScale](../ConductorCutoffs/PolynomialScale.lean) proves Lemma 9.3 as `ratio_pairs` for integer polynomials and all positive real ratios other than one.
+
+Theorem 9.1 and Lemma 9.3 are proved. Theorem 9.2 and the conductor estimates remain open.

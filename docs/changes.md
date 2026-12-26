@@ -8,4 +8,12 @@
 - Below the splitting scale, sum the reciprocals of heights on the two triangles of an integer square. Above it, shells of ratio 16 have costs decreasing by a factor two. Neither subset needs to be nonempty or larger than the other in the final estimate.
 - For the operator norm, group coefficients by magnitude in intervals of ratio 32. The mixed exponents give a geometric kernel of ratio $1/2$ on the level indices, without sorting the coefficients. The resulting bound also applies to complex matrices dominated entrywise in absolute value by the GCD kernel. The explicit absolute constant has not been optimized.
 
-Theorem 9.1 is proved. The polynomial specialization and the conductor estimates remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §9 · An algebraic proof of Lemma 9.3
+
+Write $s(x)=x+\gamma$, where $\gamma=z/d$ is the shift in the article. The polynomial $P(x)-c\,s(x)^r$ has degree at most $r-2$. For any pair $(m,n)$ and a fixed base pair $(u,v)$ with the same ratio, expanding $P(m)P(v)=P(u)P(n)$ bounds
+$$ |(s(m)s(v))^r-(s(u)s(n))^r| \ll_P Y^{2r-2}. $$
+Both bases exceed $(Y/2)^2$ for large $Y$. Factoring the difference of powers gives $|s(m)s(v)-s(u)s(n)|\ll_P 1$. Multiplication by $d$ already makes the difference integral since the terms in $\gamma^2$ cancel.
+
+Each of the boundedly many integer values places the solutions on one affine line $m=an+b$ with $a>0$. On that line $P(an+b)-wP(n)$ has degree at most $r$. An identity would preserve the set of complex roots under $x\mapsto ax+b$. Iterating simultaneously on two distinct roots forces $a=1$, and the leading coefficients then give $w=1$. Thus each line contains at most $r$ solutions. This proof works on the full dyad without derivative estimates or subdivision into smaller boxes. Both the hypothesis on the roots and the exclusion of ratio one are retained.
+
+Theorem 9.1 and Lemma 9.3 are proved. Theorem 9.2 and the conductor estimates remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
