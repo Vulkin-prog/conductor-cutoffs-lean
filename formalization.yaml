@@ -19,7 +19,12 @@ project:
     one gives a norm bound of order √D on dyadic sets. We obtain bounded
     norms on the positive values of fixed integer polynomials with positive
     leading coefficient and two distinct complex roots on large dyadic
-    intervals of arguments.
+    intervals of arguments. At arbitrary lengths we bound the restricted
+    second moment when the moduli, or the retained conductors in each
+    dyadic block, have bounded multiplicity of nontrivial ratios and
+    the second sequence satisfies a divisor-weighted square bound.
+    For second coefficients bounded by one, the estimates for moduli
+    or conductors of the form n^k + 1 are uniform in k ≥ 2.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog

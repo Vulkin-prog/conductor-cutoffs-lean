@@ -129,7 +129,35 @@ Both constants are optimal. The left one is forced at the centre, and the right 
 
 The proof first obtains strict decrease of $h_t$ by uniqueness of the maximizing measure. No Hessian computation is required. For $t>0$ the parameter $x=(1-\lambda_t)/(1+\lambda_t)$ belongs to $(0,1)$. Two polynomial estimates for $(1-x^2)\operatorname{arctanh}(x)/x$ give the global bounds. The other half follows by symmetry.
 
-The conditional theorem `Bounds.local_mass` identifies both iterated limits in Corollary 8.2 with $P_c$ for any monotone family satisfying the two bounds of Theorem 2.1. The proof of those arithmetic bounds for the article’s sums remains open. No priority claim is made.
+For the projection sums, [`Transition.variational`](../ConductorCutoffs/TransitionLower.lean)
+proves both inequalities of Theorem 2.1. At order $p=2/(1+t/H)$ with
+fixed $t\ge 0$, the lower limit on an open set is at least the supremum
+there of entropy minus $t$ times mass. The upper limit on a closed set
+is at most the corresponding supremum. The exponent is the logarithm
+of the supremal squared $p$-mean divided by $S$, with the sum normalized
+by $Q$. The prime classes satisfy the disjointness and counting
+hypotheses of §2.
+
+The [boundary hypotheses](../CutoffsChallenge.lean#L550) fix a nonzero
+integer $a$ and $\delta>0$. As $y\to\infty$, eventually $V=e^y$ is
+integral and $V^{1+\delta}\le Q\le V^3$. Take $M=V$, $N=V^2$ and
+$F=D=V$. The modulus predicate must accept every squarefree integer
+coprime to $a$ of one chosen Möbius sign. The sum uses only admissible
+moduli in $(Q,2Q]$ satisfying that predicate. The data class must
+contain the common signs of §1 on the full rectangle for some first
+support containing all primes in $(V,2V]$ and contained in that dyad.
+The second support is the full second dyad. These signs satisfy the
+two Fourier bounds and use residue $a$ on moduli coprime to $a$ and
+residue $1$ elsewhere. The predicates, sign class and first support
+may vary with the scale.
+
+For all primes and $t=0$, [`Transition.local_mass`](../ConductorCutoffs/TransitionLower.lean#L77)
+applies [`Profiles.Bounds.local_mass`](../ConductorCutoffs/ProfileLimits.lean#L82)
+to these proved bounds and the monotonicity of the projection rate. On
+a nontrivial limiting filter and for $0<r<1$, first take the lower or
+upper limit as $y\to\infty$ in the band $|\mathrm{mass}-r|<\eta$.
+Then let $\eta\downarrow0$. Both limits equal $P_c(r)$. This proves
+Corollary 8.2 for the arithmetic sums under the hypotheses above.
 
 ## §5 · Passing from prime classes to integrals
 
